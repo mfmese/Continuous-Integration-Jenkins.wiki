@@ -3,7 +3,7 @@
 * download zip file "apache-maven-3.5.4-bin.zip"
 * unzip file and copy apache-maven-3.5.4 folder into c://programfiles folder
 
-**Configuration**
+# Configuration
 * for windows open environment variables
 * * select path variable from system variables
 * * click edit button then click new button and add "C:\Program Files\apache-maven-3.5.4\bin"

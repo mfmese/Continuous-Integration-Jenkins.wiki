@@ -2,7 +2,7 @@
 * Variable set for windows environment variables (JAVA_HOME : "C:\Program Files\Java\jdk1.8.0_181")
 * Jenkins last stable version install [Jenkins download link](https://jenkins.io/download)
 * Localhost:8080 is the default access end point for Jenkins.
-* C:\Program Files (x86)\Jenkins\secrets\initialAdminPassword value entered on the page and click continue.
-* Skip the plugin page.
-* Click start using jenkins.
+* For Administor password copy the value from path: "C:\Program Files (x86)\Jenkins\secrets\initialAdminPassword" and enter in the textbox and click continue.
+* Close the plugin page.
+* Click start using jenkins button.
 * It is done

@@ -1,8 +1,8 @@
-# For Java
+# For Java Code Quality Plugins
 * CheckStle
 * PMD
 * FindBugs
-* For .Net
+# For .Net  Code Quality Plugins
 * Sonar
 
 # CheckStyle

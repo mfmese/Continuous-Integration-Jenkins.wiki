@@ -1,3 +1,4 @@
+# Create New Job
 * Click on the create New Jobs link
 * Enter an item name "first-jenkins-job"
 * select freestyle project then click ok
@@ -14,3 +15,12 @@
 * * click save button
 
 new Job is created on the main menu
+
+# Check and Build Job
+* On the main menu job is listed
+* **Status ** is green job is build successfully, if it is red, job is buid failed
+* **Weather** is sun job is build successfully, if it is cloud, job is build failed
+* **Name** name of the job
+* **Last Success** has time in second, it is successfully in time, if it is NA then build is failed
+* **Last Failure** has NA, it is successfully, if it has time, build is failed
+* **Build icon** by click, build starts

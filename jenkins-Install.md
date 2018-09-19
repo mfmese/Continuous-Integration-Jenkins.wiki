@@ -6,3 +6,7 @@
 * Close the plugin page.
 * Click start using jenkins button.
 * It is done
+### Change Admin Password 
+* got to url http://localhost:8080/securityRealm/user/admin/configure
+* enter password and verify password textbox with new password
+* click save button

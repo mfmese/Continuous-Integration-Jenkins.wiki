@@ -1,4 +1,4 @@
-# Install Plugin
+# Plugin Install 
 * click Manage Jenkins menu item
 * click Manage Plugins
 * click Avalilable
